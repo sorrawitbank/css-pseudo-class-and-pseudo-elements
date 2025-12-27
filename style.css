@@ -1,1 +1,13 @@
-/* Start coding here */
+input:disabled{
+    background-color: lightgray;
+}
+
+button:hover {
+    color: pink;
+}
+
+input:hover {
+    border-color: khaki;
+    outline: none; 
+
+}
